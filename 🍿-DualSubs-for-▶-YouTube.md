@@ -28,7 +28,6 @@
 ## 安装链接
 ### 🆕V0.4版
   * 因v0.4版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](../../DualSubs/wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
-  * 本模块不含YouTube平台支持，如需要请单独下载
   * Loon:
     * 🆕点击一键安装: [DualSubs.YouTube.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/DualSubs-YouTube/main/plugin/DualSubs.YouTube.plugin "🍿 DualSubs for ▶ YouTube") 
     * `插件`链接: [DualSubs.YouTube.plugin](../blob/main/plugin/DualSubs.YouTube.plugin?raw=true "🍿 DualSubs for ▶ YouTube")
