@@ -41,13 +41,13 @@
 ### V0.5版
   * 因v0.4版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](../../DualSubs/wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
   * Loon:
-    * 🆕点击一键安装: [DualSubs.YouTube.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/DualSubs-YouTube/tree/releases/v0.5.16/plugin/DualSubs.YouTube.plugin "🍿 DualSubs for ▶ YouTube") 
+    * 🆕点击一键安装: [DualSubs.YouTube.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/DualSubs-YouTube/releases/v0.5.16/plugin/DualSubs.YouTube.plugin "🍿 DualSubs for ▶ YouTube") 
     * `插件`链接: [DualSubs.YouTube.plugin](../blob/releases/v0.5.16/plugin/DualSubs.YouTube.plugin?raw=true "🍿 DualSubs for ▶ YouTube")
   * Quantumult X:
-    * 🆕点击一键安装: [DualSubs.YouTube.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FDualSubs-YouTube%2Fmain%2Fqxrewrite%2FDualSubs.YouTube.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%20for%20%E2%96%B6%20YouTube%22%5D%7D "🍿 DualSubs for ▶ YouTube")
+    * 🆕点击一键安装: [DualSubs.YouTube.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FDualSubs-YouTube%2F releases%2Fv0.5.16%2Fqxrewrite%2FDualSubs.YouTube.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%20for%20%E2%96%B6%20YouTube%22%5D%7D "🍿 DualSubs for ▶ YouTube")
     * `重写`链接: [DualSubs.YouTube.qxrewrite](../blob/releases/v0.5.16/qxrewrite/DualSubs.YouTube.qxrewrite?raw=true "🍿 DualSubs for ▶ YouTube")
   * Surge(Shadowrocket):
-    * 🆕点击一键安装(Shadowrocket): [DualSubs.YouTube.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/DualSubs-YouTube/tree/releases/v0.5.16/sgmodule/DualSubs.YouTube.sgmodule "🍿 DualSubs for ▶ YouTube")
+    * 🆕点击一键安装(Shadowrocket): [DualSubs.YouTube.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/DualSubs-YouTube/releases/v0.5.16/sgmodule/DualSubs.YouTube.sgmodule "🍿 DualSubs for ▶ YouTube")
     * `模块`链接: [DualSubs.YouTube.sgmodule](../blob/releases/v0.5.16/sgmodule/DualSubs.YouTube.sgmodule?raw=true "🍿 DualSubs for ▶ YouTube")
   * Stash:
     * `覆写`链接: [DualSubs.YouTube.stoverride](../blob/releases/v0.5.16/stoverride/DualSubs.YouTube.stoverride?raw=true "🍿 DualSubs for ▶ YouTube")
