@@ -28,16 +28,30 @@
 ### V0.6版
   * 因v0.4版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](../../DualSubs/wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
   * Loon:
-    * 🆕点击一键安装: [DualSubs.YouTube.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/DualSubs-YouTube/main/plugin/DualSubs.YouTube.plugin "🍿 DualSubs for ▶ YouTube") 
-    * `插件`链接: [DualSubs.YouTube.plugin](../blob/main/plugin/DualSubs.YouTube.plugin?raw=true "🍿 DualSubs for ▶ YouTube")
+    * 🆕点击一键安装: 
+      * 普通版: [DualSubs.YouTube.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/DualSubs-YouTube/main/plugin/DualSubs.YouTube.plugin "🍿 DualSubs for ▶ YouTube") 
+      * 配合去广告版: [DualSubs.YouTube.feat.ADs.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/DualSubs-YouTube/main/plugin/DualSubs.YouTube.feat.ADs.plugin "🍿 DualSubs for ▶ YouTube feat.ADs")
+    * `插件`链接: 
+      * 普通版: [DualSubs.YouTube.plugin](../blob/main/plugin/DualSubs.YouTube.plugin?raw=true "🍿 DualSubs for ▶ YouTube")
+      * 配合去广告版: [DualSubs.YouTube.feat.ADs.plugin](../blob/main/plugin/DualSubs.YouTube.feat.ADs.plugin?raw=true "🍿 DualSubs for ▶ YouTube feat.ADs")
   * Quantumult X:
-    * 🆕点击一键安装: [DualSubs.YouTube.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FDualSubs-YouTube%2Fmain%2Fqxrewrite%2FDualSubs.YouTube.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%20for%20%E2%96%B6%20YouTube%22%5D%7D "🍿 DualSubs for ▶ YouTube")
-    * `重写`链接: [DualSubs.YouTube.qxrewrite](../blob/main/qxrewrite/DualSubs.YouTube.qxrewrite?raw=true "🍿 DualSubs for ▶ YouTube")
+    * 🆕点击一键安装: 
+      * 普通版: [DualSubs.YouTube.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FDualSubs-YouTube%2Fmain%2Fqxrewrite%2FDualSubs.YouTube.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%20for%20%E2%96%B6%20YouTube%22%5D%7D "🍿 DualSubs for ▶ YouTube")
+      * 配合去广告版: [DualSubs.YouTube.feat.ADs.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FDualSubs-YouTube%2Fmain%2Fqxrewrite%2FDualSubs.YouTube.feat.ADs.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%20for%20%E2%96%B6%20YouTube%20feat.ADs%22%5D%7D "🍿 DualSubs for ▶ YouTube feat.ADs")
+    * `重写`链接: 
+      * 普通版: [DualSubs.YouTube.qxrewrite](../blob/main/qxrewrite/DualSubs.YouTube.qxrewrite?raw=true "🍿 DualSubs for ▶ YouTube")
+      * 配合去广告版: [DualSubs.YouTube.feat.ADs.qxrewrite](../blob/main/qxrewrite/DualSubs.YouTube.feat.ADs.qxrewrite?raw=true "🍿 DualSubs for ▶ YouTube feat.ADs")
   * Surge(Shadowrocket):
-    * 🆕点击一键安装(Shadowrocket): [DualSubs.YouTube.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/DualSubs-YouTube/main/sgmodule/DualSubs.YouTube.sgmodule "🍿 DualSubs for ▶ YouTube")
-    * `模块`链接: [DualSubs.YouTube.sgmodule](../blob/main/sgmodule/DualSubs.YouTube.sgmodule?raw=true "🍿 DualSubs for ▶ YouTube")
+    * 🆕点击一键安装(Shadowrocket): 
+      * 普通版: [DualSubs.YouTube.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/DualSubs-YouTube/main/sgmodule/DualSubs.YouTube.sgmodule "🍿 DualSubs for ▶ YouTube")
+      * 配合去广告版: [DualSubs.YouTube.feat.ADs.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/DualSubs-YouTube/main/sgmodule/DualSubs.YouTube.feat.ADs.sgmodule "🍿 DualSubs for ▶ YouTube feat.ADs")
+    * `模块`链接: 
+      * 普通版: [DualSubs.YouTube.sgmodule](../blob/main/sgmodule/DualSubs.YouTube.sgmodule?raw=true "🍿 DualSubs for ▶ YouTube")
+      * 配合去广告版: [DualSubs.YouTube.feat.ADs.sgmodule](../blob/main/sgmodule/DualSubs.YouTube.feat.ADs.sgmodule?raw=true "🍿 DualSubs for ▶ YouTube feat.ADs")
   * Stash:
-    * `覆写`链接: [DualSubs.YouTube.stoverride](../blob/main/stoverride/DualSubs.YouTube.stoverride?raw=true "🍿 DualSubs for ▶ YouTube")
+    * `覆写`链接: 
+      * 普通版: [DualSubs.YouTube.stoverride](../blob/main/stoverride/DualSubs.YouTube.stoverride?raw=true "🍿 DualSubs for ▶ YouTube")
+      * 配合去广告版: [DualSubs.YouTube.feat.ADs.stoverride](../blob/main/stoverride/DualSubs.YouTube.feat.ADs.stoverride?raw=true "🍿 DualSubs for ▶ YouTube feat.ADs")
 ### V0.5版
   * 因v0.4版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](../../DualSubs/wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
   * Loon:
