@@ -48,7 +48,7 @@
     * `重写`链接: [DualSubs.YouTube.qxrewrite](../blob/releases/v0.5.16/qxrewrite/DualSubs.YouTube.qxrewrite?raw=true "🍿 DualSubs for ▶ YouTube")
   * Surge(Shadowrocket):
     * 🆕点击一键安装(Shadowrocket): [DualSubs.YouTube.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/DualSubs-YouTube/tree/releases/v0.5.16/sgmodule/DualSubs.YouTube.sgmodule "🍿 DualSubs for ▶ YouTube")
-    * `模块`链接: [DualSubs.YouTube.sgmodule](../blob/main/sgmodule/DualSubs.YouTube.sgmodule?raw=true "🍿 DualSubs for ▶ YouTube")
+    * `模块`链接: [DualSubs.YouTube.sgmodule](../blob/releases/v0.5.16/sgmodule/DualSubs.YouTube.sgmodule?raw=true "🍿 DualSubs for ▶ YouTube")
   * Stash:
     * `覆写`链接: [DualSubs.YouTube.stoverride](../blob/releases/v0.5.16/stoverride/DualSubs.YouTube.stoverride?raw=true "🍿 DualSubs for ▶ YouTube")
 
