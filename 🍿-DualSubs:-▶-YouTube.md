@@ -43,8 +43,8 @@
     * 🆕点击一键安装: [DualSubs.YouTube.plugin](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FYouTube%2Fmain%2Fmodules%2FDualSubs.YouTube.plugin "🍿 DualSubs: ▶ YouTube") 
     * `插件`链接: [DualSubs.YouTube.plugin](../raw/main/modules/DualSubs.YouTube.plugin "🍿 DualSubs: ▶ YouTube")
   * Quantumult X:
-    * 🆕点击一键安装: [DualSubs.YouTube.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FYouTube%2Fmain%2Fmodules%2FDualSubs.YouTube.snippet%3Fraw%3Dtrue%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%20for%20%E2%96%B6%20YouTube%22%5D%7D "🍿 DualSubs: ▶ YouTube")
-    * `重写`链接: [DualSubs.YouTube.snippet](../raw/main/modules/DualSubs.YouTube.snippet% "🍿 DualSubs: ▶ YouTube")
+    * 🆕点击一键安装: [DualSubs.YouTube.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FDualSubs%2FYouTube%2Fraw%2Fmain%2Fmodules%2FDualSubs.YouTube.snippet%2Ctag%3D%F0%9F%8D%BF%20DualSubs%3A%20%E2%96%B6%20YouTube%22%5D%7D "🍿 DualSubs: ▶ YouTube")
+    * `重写`链接: [DualSubs.YouTube.snippet](../raw/main/modules/DualSubs.YouTube.snippet "🍿 DualSubs: ▶ YouTube")
   * Surge(Shadowrocket):
     * 🆕点击一键安装(Shadowrocket): [DualSubs.YouTube.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/YouTube/main/modules/DualSubs.YouTube.sgmodule "🍿 DualSubs: ▶ YouTube")
     * `模块`链接: [DualSubs.YouTube.sgmodule](../raw/main/modules/DualSubs.YouTube.sgmodule "🍿 DualSubs: ▶ YouTube")
