@@ -36,7 +36,22 @@
       4. 功能将会持续增加
 
 ## 安装链接
-### 🆕V0.7版
+### 🆕V0.8版
+  * 字幕合成脚本现在与 Universal 版共用
+  * 不再提供`配合去广告版`，将`YouTube去广告模块`置于本字幕插件下方（优先级高于本字幕插件）即可
+  * Loon:
+    * 🆕点击一键安装: [DualSubs.YouTube.plugin](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FYouTube%2Fmain%2Fmodules%2FDualSubs.YouTube.plugin "🍿 DualSubs: ▶ YouTube") 
+    * `插件`链接: [DualSubs.YouTube.plugin](../raw/main/modules/DualSubs.YouTube.plugin "🍿 DualSubs: ▶ YouTube")
+  * Quantumult X:
+    * 🆕点击一键安装: [DualSubs.YouTube.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FYouTube%2Fmain%2Fmodules%2FDualSubs.YouTube.snippet%3Fraw%3Dtrue%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%20for%20%E2%96%B6%20YouTube%22%5D%7D "🍿 DualSubs: ▶ YouTube")
+    * `重写`链接: [DualSubs.YouTube.snippet](../raw/main/modules/DualSubs.YouTube.snippet% "🍿 DualSubs: ▶ YouTube")
+  * Surge(Shadowrocket):
+    * 🆕点击一键安装(Shadowrocket): [DualSubs.YouTube.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/YouTube/main/modules/DualSubs.YouTube.sgmodule "🍿 DualSubs: ▶ YouTube")
+    * `模块`链接: [DualSubs.YouTube.sgmodule](../raw/main/modules/DualSubs.YouTube.sgmodule "🍿 DualSubs: ▶ YouTube")
+  * Stash:
+    * 🆕点击一键安装: [DualSubs.YouTube.stoverride](https://link.stash.ws/install-override/raw.githubusercontent.com/DualSubs/YouTube/main/modules/DualSubs.YouTube.stoverride "🍿 DualSubs: ▶ YouTube") 
+    * `覆写`链接: [DualSubs.YouTube.stoverride](../raw/main/modules/DualSubs.YouTube.stoverride "🍿 DualSubs: ▶ YouTube")
+### V0.7版
   * 因v0.4版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](../../DualSubs/wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
   * Loon:
     * 🆕点击一键安装: 
@@ -54,7 +69,7 @@
       * 配合去广告版: [DualSubs.YouTube.feat.ADs.qxrewrite](../raw/main/qxrewrite/DualSubs.YouTube.feat.ADs.qxrewrite "🍿 DualSubs: ▶ YouTube feat.ADs")
   * Surge(Shadowrocket):
     * 🆕点击一键安装(Shadowrocket): 
-      * 普通版: [DualSubs.YouTube.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/DualSubs-YouTube/main/sgmodule/DualSubs.YouTube.sgmodule "🍿 DualSubs: ▶ YouTube")
+      * 普通版: [DualSubs.YouTube.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/YouTube/main/sgmodule/DualSubs.YouTube.sgmodule "🍿 DualSubs: ▶ YouTube")
       * 配合去广告版: [DualSubs.YouTube.feat.ADs.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/YouTube/main/sgmodule/DualSubs.YouTube.feat.ADs.sgmodule "🍿 DualSubs: ▶ YouTube feat.ADs")
     * `模块`链接: 
       * 普通版: [DualSubs.YouTube.sgmodule](../raw/main/sgmodule/DualSubs.YouTube.sgmodule "🍿 DualSubs: ▶ YouTube")
@@ -78,4 +93,18 @@
     * `覆写`链接: [DualSubs.YouTube.stoverride](../raw/releases/v0.5.16/stoverride/DualSubs.YouTube.stoverride "🍿 DualSubs: ▶ YouTube")
 
 ## 更新日志
-  * 
+  * V0.8.x
+    * 字幕合成脚本现在与 Universal 版共用(DualSubs.Subtitles.Composite.response)
+    * 支持 Loon 插件内快捷选项
+    * 支持默认开启字幕选项
+    * 相同语言（代码）的字幕不会合成（为两行相同的）字幕
+    * 分离翻译器（翻译字幕脚本）与合成器（合成字幕脚本）
+    * 增加 Google 翻译接口
+    * 增加 Azure 美国政府版 翻译接口
+  * V0.7.x
+    * 同步新的环境架构
+    * 简化 BoxJs 设置面板
+    * 重构官方字幕缓存架构
+    * 修复 DeepL 翻译接口
+    * 更新 EXTM3U 解析器
+    * 更新 WebVTT 解析器
