@@ -37,7 +37,7 @@
 
 ## 安装链接
 ### 🆕V0.8版
-  * 字幕合成脚本现在与 Universal 版共用
+  * 字幕合成与翻译脚本，现在与 Universal 版共用
   * 不再提供`配合去广告版`，将`YouTube去广告模块`置于本字幕插件下方（优先级高于本字幕插件）即可
   * Loon:
     * 🆕点击一键安装: [DualSubs.YouTube.plugin](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FYouTube%2Fmain%2Fmodules%2FDualSubs.YouTube.plugin "🍿 DualSubs: ▶ YouTube") 
@@ -52,6 +52,9 @@
     * 🆕点击一键安装: [DualSubs.YouTube.stoverride](https://link.stash.ws/install-override/raw.githubusercontent.com/DualSubs/YouTube/main/modules/DualSubs.YouTube.stoverride "🍿 DualSubs: ▶ YouTube") 
     * `覆写`链接: [DualSubs.YouTube.stoverride](../raw/main/modules/DualSubs.YouTube.stoverride "🍿 DualSubs: ▶ YouTube")
 ### V0.7版
+<details>
+<summary>已移除，不再提供</summary>
+
   * 因v0.4版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](../../DualSubs/wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
   * Loon:
     * 🆕点击一键安装: 
@@ -78,6 +81,8 @@
     * `覆写`链接: 
       * 普通版: [DualSubs.YouTube.stoverride](../raw/main/stoverride/DualSubs.YouTube.stoverride "🍿 DualSubs: ▶ YouTube")
       * 配合去广告版: [DualSubs.YouTube.feat.ADs.stoverride](../raw/main/stoverride/DualSubs.YouTube.feat.ADs.stoverride "🍿 DualSubs: ▶ YouTube feat.ADs")
+</details>
+
 ### V0.5版
   * 因v0.4版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](../../DualSubs/wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
   * Loon:
