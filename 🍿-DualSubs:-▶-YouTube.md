@@ -99,11 +99,13 @@
 
 ## 更新日志
   * V0.8.x
-    * 字幕合成脚本现在与 Universal 版共用(DualSubs.Subtitles.Composite.response)
     * 支持 Loon 插件内快捷选项
     * 支持默认开启字幕选项
     * 相同语言（代码）的字幕不会合成（为两行相同的）字幕
     * 分离翻译器（翻译字幕脚本）与合成器（合成字幕脚本）
+    * 字幕合成脚本现在与 Universal 版共用(DualSubs.Subtitles.Composite.response)
+    * 字幕翻译脚本现在与 Universal 版共用(DualSubs.Subtitles.Translate.response)
+
   * V0.7.x
     * 同步新的环境架构
     * 简化 BoxJs 设置面板
