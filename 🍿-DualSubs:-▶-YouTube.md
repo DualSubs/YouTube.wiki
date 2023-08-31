@@ -98,6 +98,9 @@
     * `覆写`链接: [DualSubs.YouTube.stoverride](../raw/releases/v0.5.16/stoverride/DualSubs.YouTube.stoverride "🍿 DualSubs: ▶ YouTube")
 
 ## 更新日志
+  * V0.9.x
+    * 
+
   * V0.8.x
     * 支持 Loon 插件内快捷选项
     * 支持默认开启字幕选项
