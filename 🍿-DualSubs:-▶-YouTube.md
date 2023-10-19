@@ -38,7 +38,7 @@
 ## 安装链接
 ### 🆕V0.9版
   * 字幕合成与翻译脚本，现在与 Universal 版共用
-  * 不再提供`配合去广告版`，将`YouTube去广告模块`置于本字幕插件下方（优先级高于本字幕插件）即可
+  * 不再提供`配合去广告版`，将`YouTube去广告模块`优先级高于本字幕插件（Surge为置于本插件下方，Loon为置于本插件上方）即可
   * Loon:
     * 🆕点击一键安装: [DualSubs.YouTube.plugin](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FYouTube%2Fmain%2Fmodules%2FDualSubs.YouTube.plugin "🍿 DualSubs: ▶ YouTube") 
     * `插件`链接: [DualSubs.YouTube.plugin](../raw/main/modules/DualSubs.YouTube.plugin "🍿 DualSubs: ▶ YouTube")
