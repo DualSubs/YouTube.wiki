@@ -65,8 +65,8 @@
       * 配合去广告版: [DualSubs.YouTube.feat.ADs.plugin](../raw/main/plugin/DualSubs.YouTube.feat.ADs.plugin "🍿 DualSubs for ▶ YouTube feat.ADs")
   * Quantumult X:
     * 🆕点击一键安装: 
-      * 普通版: [DualSubs.YouTube.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FYouTube%2Fmain%2Fqxrewrite%2FDualSubs.YouTube.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%20for%20%E2%96%B6%20YouTube%22%5D%7D "🍿 DualSubs: ▶ YouTube")
-      * 配合去广告版: [DualSubs.YouTube.feat.ADs.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FYouTube%2Fmain%2Fqxrewrite%2FDualSubs.YouTube.feat.ADs.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%20for%20%E2%96%B6%20YouTube%20feat.ADs%22%5D%7D "🍿 DualSubs: ▶ YouTube feat.ADs")
+      * 普通版: [DualSubs.YouTube.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FYouTube%2Fraw%2Fmain%2Fqxrewrite%2FDualSubs.YouTube.qxrewrite%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%20for%20%E2%96%B6%20YouTube%22%5D%7D "🍿 DualSubs: ▶ YouTube")
+      * 配合去广告版: [DualSubs.YouTube.feat.ADs.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FYouTube%2Fraw%2Fmain%2Fqxrewrite%2FDualSubs.YouTube.feat.ADs.qxrewrite%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%20for%20%E2%96%B6%20YouTube%20feat.ADs%22%5D%7D "🍿 DualSubs: ▶ YouTube feat.ADs")
     * `重写`链接: 
       * 普通版: [DualSubs.YouTube.qxrewrite](../raw/main/qxrewrite/DualSubs.YouTube.qxrewrite "🍿 DualSubs: ▶ YouTube")
       * 配合去广告版: [DualSubs.YouTube.feat.ADs.qxrewrite](../raw/main/qxrewrite/DualSubs.YouTube.feat.ADs.qxrewrite "🍿 DualSubs: ▶ YouTube feat.ADs")
