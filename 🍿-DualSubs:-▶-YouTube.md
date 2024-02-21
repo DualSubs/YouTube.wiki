@@ -51,6 +51,8 @@
   * Stash:
     * 🆕点击一键安装: [DualSubs.YouTube.stoverride](https://link.stash.ws/install-override/raw.githubusercontent.com/DualSubs/YouTube/main/modules/DualSubs.YouTube.stoverride "🍿 DualSubs: ▶ YouTube") 
     * `覆写`链接: [DualSubs.YouTube.stoverride](../raw/main/modules/DualSubs.YouTube.stoverride "🍿 DualSubs: ▶ YouTube")
+  * Egern:
+    * `模块`链接: [DualSubs.YouTube.yaml](../raw/main/modules/DualSubs.YouTube.yaml "🍿 DualSubs: ▶ YouTube")
 ### V0.7版
 <details>
 <summary>已移除，不再提供</summary>
