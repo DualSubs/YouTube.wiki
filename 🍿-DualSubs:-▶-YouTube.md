@@ -45,15 +45,17 @@
   * Quantumult X:
     * 🆕点击一键安装: [DualSubs.YouTube.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fgithub.com%2FDualSubs%2FYouTube%2Fraw%2Fmain%2Fmodules%2FDualSubs.YouTube.snippet%2Ctag%3D%F0%9F%8D%BF%20DualSubs%3A%20%E2%96%B6%20YouTube%22%5D%7D "🍿 DualSubs: ▶ YouTube")
     * `重写`链接: [DualSubs.YouTube.snippet](../raw/main/modules/DualSubs.YouTube.snippet "🍿 DualSubs: ▶ YouTube")
-  * Surge(Shadowrocket):
-    * 🆕点击一键安装(Shadowrocket): [DualSubs.YouTube.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/YouTube/main/modules/DualSubs.YouTube.sgmodule "🍿 DualSubs: ▶ YouTube")
-    * 🆕点击一键安装(Surge): [DualSubs.YouTube.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/DualSubs/YouTube/raw/main/modules/DualSubs.YouTube.sgmodule "🍿 DualSubs: ▶ YouTube")
+  * Surge:
+    * 🆕点击一键安装: [DualSubs.YouTube.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/DualSubs/YouTube/raw/main/modules/DualSubs.YouTube.sgmodule "🍿 DualSubs: ▶ YouTube")
     * `模块`链接: [DualSubs.YouTube.sgmodule](../raw/main/modules/DualSubs.YouTube.sgmodule "🍿 DualSubs: ▶ YouTube")
   * Stash:
     * 🆕点击一键安装: [DualSubs.YouTube.stoverride](https://link.stash.ws/install-override/raw.githubusercontent.com/DualSubs/YouTube/main/modules/DualSubs.YouTube.stoverride "🍿 DualSubs: ▶ YouTube") 
     * `覆写`链接: [DualSubs.YouTube.stoverride](../raw/main/modules/DualSubs.YouTube.stoverride "🍿 DualSubs: ▶ YouTube")
   * Egern:
     * `模块`链接: [DualSubs.YouTube.yaml](../raw/main/modules/DualSubs.YouTube.yaml "🍿 DualSubs: ▶ YouTube")
+  * Shadowrocket:
+    * 🆕点击一键安装: [DualSubs.YouTube.srmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/YouTube/main/modules/DualSubs.YouTube.srmodule "🍿 DualSubs: ▶ YouTube")
+    * `模块`链接: [DualSubs.YouTube.srmodule](../raw/main/modules/DualSubs.YouTube.srmodule "🍿 DualSubs: ▶ YouTube")
 ### V0.7版
 <details>
 <summary>已移除，不再提供</summary>
