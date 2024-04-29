@@ -89,7 +89,9 @@
 </details>
 
 ### V0.5版
-  * 因v0.4版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](../../DualSubs/wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置
+<details>
+<summary>因v0.4版结构升级，旧版用户请清空[`DualSubs在BoxJs的全部设置`](../../DualSubs/wiki/在BoxJs中清除DualSubs的储存数据#清除全部储存数据)后重新设置</summary>
+
   * Loon:
     * 点击一键安装: [DualSubs.YouTube.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/YouTube/releases/v0.5.16/plugin/DualSubs.YouTube.plugin "🍿 DualSubs: ▶ YouTube") 
     * `插件`链接: [DualSubs.YouTube.plugin](../raw/releases/v0.5.16/plugin/DualSubs.YouTube.plugin "🍿 DualSubs: ▶ YouTube")
@@ -101,6 +103,7 @@
     * `模块`链接: [DualSubs.YouTube.sgmodule](../raw/releases/v0.5.16/sgmodule/DualSubs.YouTube.sgmodule "🍿 DualSubs: ▶ YouTube")
   * Stash:
     * `覆写`链接: [DualSubs.YouTube.stoverride](../raw/releases/v0.5.16/stoverride/DualSubs.YouTube.stoverride "🍿 DualSubs: ▶ YouTube")
+</details>
 
 ## 更新日志
   * V0.9.x
